@@ -26,8 +26,12 @@
 <meta name="citation_author" content="Agrawal, Pulkit">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_conference_title" content="IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)">
+<meta name="citation_publisher" content="IEEE">
+<meta name="citation_firstpage" content="1428">
+<meta name="citation_lastpage" content="1435">
+<meta name="citation_doi" content="10.1109/IROS61738.2026.11776350">
 <meta name="citation_arxiv_id" content="2605.15548">
-<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2605.15548">
+<meta name="citation_pdf_url" content="https://martinpeticco.com/karma/static/pdfs/karma.pdf">
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>%F0%9F%91%8C</text></svg>">
 <link rel="canonical" href="https://martinpeticco.com/karma/">
@@ -59,15 +63,16 @@
 <!-- ============ HERO ============ -->
 <header class="hero">
   <div class="wrap">
-    <div class="venue">IROS 2026 · arXiv:2605.15548</div>
+    <div class="venue">IEEE/RSJ IROS 2026 · DOI: 10.1109/IROS61738.2026.11776350</div>
     <h1><strong>KaRMA:</strong> A Kinematic Metric for Fine Manipulation Ability in Robotic Hands</h1>
     <div class="authors">
       <a href="https://martinpeticco.com" target="_blank" rel="noopener">Martin Peticco</a> &nbsp;·&nbsp; <a href="https://people.csail.mit.edu/pulkitag/" target="_blank" rel="noopener">Pulkit Agrawal</a>
     </div>
     <div class="affil">Improbable AI Lab, Massachusetts Institute of Technology</div>
     <div class="links">
-      <a class="btn" href="https://arxiv.org/abs/2605.15548" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>arXiv</a>
-      <a class="btn ghost" href="https://arxiv.org/pdf/2605.15548" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>PDF</a>
+      <a class="btn" href="https://ieeexplore.ieee.org/document/11776350" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>IEEE Xplore</a>
+      <a class="btn ghost" href="https://arxiv.org/abs/2605.15548" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>arXiv</a>
+      <a class="btn ghost" href="static/pdfs/karma.pdf" target="_blank" rel="noopener"><svg><use href="#i-doc"/></svg>PDF</a>
       <a class="btn ghost" href="https://github.com/mfpeticco/karma-hand-metric" target="_blank" rel="noopener"><svg><use href="#i-gh"/></svg>Code</a>
       <a class="btn ghost" href="#bibtex"><svg><use href="#i-quote"/></svg>BibTeX</a>
     </div>
@@ -275,7 +280,7 @@
           controllable axes, recording how many of 228 equal-area orientation bins (<a href="https://doi.org/10.1086/427976" target="_blank" rel="noopener">HEALPix</a>) are reachable.</p>
         <p><strong>4. Scoring.</strong> Reachable volume gives KaRMA-T, orientation coverage gives KaRMA-R, and the
           spread across seeds gives KaRMA-S. Lengths are non-dimensionalized by a hand-size constant so scores compare
-          across hands. See the <a href="https://arxiv.org/abs/2605.15548" target="_blank" rel="noopener">paper</a> for the full formulation.</p>
+          across hands. See the <a href="https://ieeexplore.ieee.org/document/11776350" target="_blank" rel="noopener">paper</a> for the full formulation.</p>
       </div>
       <figure class="fig">
         <img src="static/images/metric_method.png" alt="Pinch grasp setup: capsule finger links, sphere, contact normals, pinch axis, and motion primitives" loading="lazy">
@@ -402,20 +407,24 @@ python run_metric.py --config robots/robot_leap.yaml
   title     = {A Kinematic Metric for Fine Manipulation Ability in Robotic Hands},
   author    = {Peticco, Martin and Agrawal, Pulkit},
   booktitle = {IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)},
-  year      = {2026}
+  pages     = {1428--1435},
+  year      = {2026},
+  doi       = {10.1109/IROS61738.2026.11776350}
 }</code></pre>
     </div>
     <h3>Acknowledgments</h3>
-    <p style="color:var(--muted);margin-top:0">Supported in part by the Ministry of Trade, Industry, and Energy (MOTIE),
-      Korea, under the Global Industrial Technology Cooperation Center program supervised by KIAT (Grant P0028435); by
-      PEGATRON Corporation under the 2026–2030 MIT-PEGATRON Prometheus Research Collaboration Program; and by Analog
-      Devices Inc. We thank the Improbable AI Lab for helpful discussions.</p>
+    <p style="color:var(--muted);margin-top:0">We thank the Improbable AI Lab for helpful discussions and feedback. This research
+      was supported in part by the Ministry of Trade, Industry, and Energy (MOTIE), Korea, under the Global Industrial
+      Technology Cooperation Center program supervised by the Korea Institute for Advancement of Technology (KIAT) (Grant
+      No. P0028435). We were also supported by PEGATRON Corporation under the 2026–2030 MIT-PEGATRON Prometheus Research
+      Collaboration Program, by Analog Devices Inc. (ADI), and by Magna Inc.</p>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
     <a href="https://martinpeticco.com" target="_blank" rel="noopener">martinpeticco.com</a> &nbsp;·&nbsp;
+    <a href="https://ieeexplore.ieee.org/document/11776350" target="_blank" rel="noopener">IEEE Xplore</a> &nbsp;·&nbsp;
     <a href="https://arxiv.org/abs/2605.15548" target="_blank" rel="noopener">arXiv</a> &nbsp;·&nbsp;
     <a href="https://github.com/mfpeticco/karma-hand-metric" target="_blank" rel="noopener">Code</a> &nbsp;·&nbsp;
     Improbable AI Lab, MIT
